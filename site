@@ -1,0 +1,7 @@
+echo "# site-academia-2" >> README.md 
+git init 
+git add README.md 
+git commit -m "primeiro commit" 
+git branch -M main 
+git remote add origin https://github.com/joaoritter996/site-academia-2.git
+ git push -u origin main
